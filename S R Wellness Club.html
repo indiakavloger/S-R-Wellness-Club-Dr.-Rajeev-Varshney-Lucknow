@@ -707,6 +707,92 @@
   }
   .g-item:hover .g-overlay { opacity: 1; }
 
+  /* ---------- DNA & GENOMICS FEATURED ---------- */
+  .dna-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+    margin-bottom: 34px;
+  }
+  .dna-card {
+    background: var(--green);
+    color: var(--on-deep);
+    border: 1px solid rgba(255, 255, 255, .14);
+    border-radius: 24px;
+    padding: 28px;
+    box-shadow: var(--shadow-lg);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+    transition: transform .28s cubic-bezier(.22, 1, .36, 1), box-shadow .28s ease;
+  }
+  .dna-card.alt {
+    background: var(--card);
+    color: var(--ink);
+    border: 2px solid var(--green-2);
+  }
+  .dna-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, .13);
+    color: var(--leaf);
+    align-self: flex-start;
+    margin-bottom: 12px;
+  }
+  .dna-card.alt .dna-badge {
+    background: var(--gold-soft);
+    color: var(--green);
+  }
+  :root[data-theme="dark"] .dna-card.alt .dna-badge { color: var(--gold); }
+  .dna-card h3 { font-family: "DM Serif Display", serif; font-weight: 400; font-size: clamp(1.5rem, 2.8vw, 1.95rem); line-height: 1.12; margin-bottom: 6px; }
+  .dna-sub { font-size: 0.9rem; opacity: .85; margin: 0 0 16px; }
+  .dna-metrics {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 18px;
+  }
+  .dna-metric {
+    background: rgba(255, 255, 255, .08);
+    border: 1px solid rgba(255, 255, 255, .14);
+    border-radius: 14px;
+    padding: 10px 14px;
+  }
+  .dna-card.alt .dna-metric {
+    background: var(--bg);
+    border-color: var(--line);
+  }
+  .dna-metric strong { display: block; font-size: 1.15rem; font-weight: 800; color: var(--gold); }
+  .dna-card.alt .dna-metric strong { color: var(--green-2); }
+  .dna-metric span { font-size: 0.8rem; opacity: .85; }
+  .dna-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+  }
+  .dna-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 0.92rem;
+    line-height: 1.48;
+  }
+  .dna-list svg { flex: 0 0 auto; margin-top: 3px; color: var(--leaf); }
+  .dna-card.alt .dna-list svg { color: var(--green-2); }
+  @media (max-width: 820px) { .dna-grid { grid-template-columns: 1fr; } }
+
   /* ---------- SERVICES ---------- */
   .s-grid {
     display: grid;
@@ -1634,11 +1720,54 @@
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <span class="eyebrow">Coaching Programs</span>
-          <h2>Services for body, mind &amp; routine</h2>
+          <span class="eyebrow">Coaching &amp; Genomics Programs</span>
+          <h2>Services for body, mind &amp; DNA</h2>
         </div>
-        <p>Pick one program or combine several. Every plan starts with a one-to-one conversation about your goals.</p>
+        <p>Explore our specialized DNA &amp; Student Genomics programs alongside personalized nutrition, fitness, and lifestyle coaching.</p>
       </div>
+
+      <div class="dna-grid">
+        <div class="dna-card reveal tilt-card">
+          <span class="dna-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 15c6.667-6 13.333 0 20-6"/><path d="M9 22c1.798-1.998 2.518-3.995 2.807-5.993"/><path d="M15 2c-1.798 1.998-2.518 3.995-2.807 5.993"/><path d="m17 6-2.5-2.5"/><path d="m14 8-1-1"/><path d="m7 18 2.5 2.5"/><path d="m3.5 14.5.5.5"/><path d="m20 9 .5.5"/><path d="m6.5 12.5 1 1"/><path d="m16.5 10.5 1 1"/><path d="m10 16 1.5 1.5"/></svg>
+            Signature Genomics
+          </span>
+          <h3>Advanced DNA Testing Program</h3>
+          <p class="dna-sub">Comprehensive genetic blueprint with personalized wellness &amp; nutrition guidance.</p>
+          <div class="dna-metrics">
+            <div class="dna-metric"><strong>225</strong><span>Phenotypes Analyzed</span></div>
+            <div class="dna-metric"><strong>19 Panels</strong><span>14 Primary + 5 Summary</span></div>
+          </div>
+          <ul class="dna-list">
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span><strong>150-Page DNA Report PDF</strong> &amp; <strong>1-hour Online Genetic Counselling</strong> by Experienced Genetic Counsellors with the Client</span></li>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span><strong>30&ndash;35 Page</strong> Personalized Gene-based Action Plan</span></li>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span><strong>1-Year</strong> Wellness Helpdesk Assistance (WHD)</span></li>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span><strong>6-Year</strong> Electronic Gene Banking Facility</span></li>
+          </ul>
+          <button class="btn open-consult" type="button" data-program="Advanced DNA Testing Program" style="width:100%;">Book Advanced DNA Testing</button>
+        </div>
+
+        <div class="dna-card alt reveal tilt-card" style="--d:80ms">
+          <span class="dna-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            Ages 6 &ndash; 21 Years
+          </span>
+          <h3>Student Genomics 360</h3>
+          <p class="dna-sub">For Children &amp; Students aged 6&ndash;21: DNA insights + psychometric &amp; career guidance.</p>
+          <div class="dna-metrics">
+            <div class="dna-metric"><strong>100</strong><span>Phenotypes Analyzed</span></div>
+            <div class="dna-metric"><strong>9 Panels</strong><span>Student Wellness &amp; Traits</span></div>
+          </div>
+          <ul class="dna-list">
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span><strong>70-Page DNA Report PDF</strong> &amp; <strong>1-hour Genetic Counselling</strong> by Experienced Genetic Counsellors with Student &amp; Parents</span></li>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span><strong>20&ndash;25 Page</strong> Personalized Gene-based Action Plan</span></li>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Online Psychometric Assessments</strong> (Aptitude, Interest &amp; Personality Tests) + <strong>1-hour Academics &amp; Career Counselling</strong> with Student &amp; Parents by Experienced Career Psychologist + Personalized Academics &amp; Career Action Plan</span></li>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span><strong>30-min Parent Coaching</strong> + <strong>1-Year</strong> Wellness Helpdesk Assistance + <strong>6-Year</strong> Gene Banking Facility</span></li>
+          </ul>
+          <button class="btn open-consult" type="button" data-program="Student Genomics 360 (Ages 6-21)" style="width:100%;">Book Student Genomics 360</button>
+        </div>
+      </div>
+
       <div class="s-grid">
       <div class="s-card reveal tilt-card" style="--d:0ms">
         <div class="s-icon" aria-hidden="true">
@@ -1829,6 +1958,8 @@
         <input id="cfName" required placeholder="Full name" />
         <label for="cfProgram">I am interested in</label>
         <select id="cfProgram">
+          <option>Advanced DNA Testing Program</option>
+          <option>Student Genomics 360 (Ages 6-21)</option>
           <option>Weight Management</option>
           <option>Nutrition &amp; Diet Plans</option>
           <option>Skin &amp; Hair Nutrition</option>
@@ -1901,6 +2032,8 @@
         <div>
           <label for="pGoal">Primary Goal</label>
           <select id="pGoal">
+            <option>Advanced DNA Testing Program</option>
+            <option>Student Genomics 360 (Ages 6-21)</option>
             <option>Weight Management</option>
             <option>Nutrition &amp; Diet Plans</option>
             <option>Skin &amp; Glow</option>
